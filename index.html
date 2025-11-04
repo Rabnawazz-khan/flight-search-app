@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Flight Search App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1>✈️ Flight Search</h1>
+
+    <div class="card">
+      <div class="field">
+        <label>From Airport Code:</label>
+        <input id="from" placeholder="LHE" />
+      </div>
+
+      <div class="field">
+        <label>To Airport Code:</label>
+        <input id="to" placeholder="DXB" />
+      </div>
+
+      <div class="field">
+        <label>Date:</label>
+        <input id="date" type="date" />
+      </div>
+
+      <div class="filters">
+        <label><input type="checkbox" id="nonstop" /> Non-stop Only</label>
+        <label><input type="checkbox" id="oneway" /> One-way</label>
+      </div>
+
+      <button onclick="searchFlights()">Search Flights</button>
+    </div>
+
+    <div id="results"></div>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
